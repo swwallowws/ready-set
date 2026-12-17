@@ -22,7 +22,8 @@ working on it.
 - `shared/`: what the web app and the extension share (the roll, the player, the design system copy)
 - `scripts/`: deploy, release, smoke and sound checks
 - `third_party/guitarpro/`: the vendored Guitar Pro parser, with its one patch
-- `docs/`: `browser.md` (proxy and bindings) and `ableton-template.md`
+- `docs/`: `browser.md` (proxy and bindings), `ableton-template.md` and `ableton-sdk.md` (what the
+  Extensions SDK can't do yet; add to it)
 
 ## Rules
 
